@@ -156,6 +156,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="AITest2.cpp" />
     <ClCompile Include="AIText.cpp" />
   </ItemGroup>
   <ItemGroup>
